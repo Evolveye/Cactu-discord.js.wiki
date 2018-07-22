@@ -35,12 +35,17 @@ So now it`s time to describe every `config` property:
  * `filters`: Filters - more informations ~~here~~
  * `commands`: Commands - more informations ~~here~~
  * `spamConfig: {}`: Settings for spam prevent
-   * `interval`: How often spammer have to write messages to get the spam point?
+   * `interval`: How often spammer have to write messages to get the spam point? (miliseconds)
    * `points`: How many points spammer have to have to get the spammer role?
    * `roleId`: Id of the role, which spammer get after rich `points` count of spam points
 
 ## Example
+`node --experimental-modules "./app.mjs"`  
+If you haven't `./commands.mjs` and `./filters.mjs` files, go to next wiki pages
+
 ```js
+// app.mjs
+
 import CactuDiscordBot from "cactu-discord.js"
 import commands from "./commands.mjs"
 import filters from "./filters.mjs"
