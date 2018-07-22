@@ -75,8 +75,8 @@ What does `commandName( /* data */ ) { /* code */ }` means? What is the data and
 You can create 2 types of parameters, in 2 variations. In total, you can create 4 forms of parameters.
  1. **Required parameter**: `param: /regular expression/`, normal regular expression
  2. **Optional parameter**: `param: "/regular expression/"`, regular expression like a string
- 3. **Required any string of characters**: `param: "!!!", three exclamation marks
- 4. **Optional any string of characters**: `param: "...", three dots
+ 3. **Required any string of characters**: `param: "!!!"`, three exclamation marks
+ 4. **Optional any string of characters**: `param: "..."`, three dots
 
 #### Example
 ```js
