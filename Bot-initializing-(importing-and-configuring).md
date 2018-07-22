@@ -32,8 +32,8 @@ const config = {
 
 So now it`s time to describe every `config` property:
  * `token: ""`: Discord app token. You can find it on Discord developer page
- * `filters`: Filters - more informations ~~here~~
- * `commands`: Commands - more informations ~~here~~
+ * `filters`: Filters - more informations [here](https://github.com/PawelekS/Cactu-discord.js/wiki/Filters-creating)
+ * `commands`: Commands - more informations [here](https://github.com/PawelekS/Cactu-discord.js/wiki/Commands-creating)
  * `spamConfig: {}`: Settings for spam prevent
    * `interval`: How often spammer have to write messages to get the spam point? (miliseconds)
    * `points`: How many points spammer have to have to get the spammer role?
