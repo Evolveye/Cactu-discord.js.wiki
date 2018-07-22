@@ -138,7 +138,7 @@ This is a good place for tell you how you can use own data inside commands. The 
 ```js
 // ./app.mjs
 
-import CactuDiscordBot from "../cactu-discord.js/index.mjs"
+import CactuDiscordBot from "cactu-discord.js"
 import commands from "./commands.mjs"
 
 const Cactu = new CactuDiscordBot( { commands, token:`secret` } )
