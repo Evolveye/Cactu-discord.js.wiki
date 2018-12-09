@@ -133,4 +133,6 @@ cc! myFunc
 
 ## All is good but... How can I import commands to bot?
 That's really easy! Type `<prefix>` and bot will return instruction.  
-Send `<prefix> $ load commands` and attach the commands file. 
+Send `<prefix> $ load commands` and attach the commands file.
+
+You can use [that file](https://github.com/PawelekS/Cactu-discord.js/blob/master/example-commands.mjs) to load your first commands
