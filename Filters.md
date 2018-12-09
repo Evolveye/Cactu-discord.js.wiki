@@ -35,7 +35,7 @@ Every filter is evaluated inside bot instance, so you can use only its propertie
  * `$.bot`: CactuDiscordBot instance
  * `$.db`: Empty object - you can save inside that your data
 
-[more about visible variables](https://github.com/PawelekS/Cactu-discord.js/wiki/Commands/_edit#variables-visible-for-commands-code)
+[More about visible variables](https://github.com/PawelekS/Cactu-discord.js/wiki/Commands#variables-visible-for-commands-code)
 
 ## All is good but... How can I import filters to bot?
 That's really easy! Type `<prefix>` and bot will return instruction.  
