@@ -8,7 +8,7 @@ Secondly, you have to create a bot instance
 import CactuDiscordBot from "cactu-discord.js"
 
 // Secondly:
-new CactuDiscordBot( { token:`secret` } )
+new CactuDiscordBot( { token:`/-secret-/` } )
                           /* ^- configuration object */
 ```
 
@@ -16,11 +16,9 @@ That's it! Your bot is working but... it does nothing.
 Let's improve the configuration object.
 
 ## More options than nothing. Configuration object
-Full set of options:
+Full set of options (still like nothing, lol):
 ```js
 const config = {
-  filters: Array,
-  commands: Object,
   spamConfig: {
     interval: Number,
     points: Number
@@ -32,8 +30,6 @@ const config = {
 
 So now it`s time to describe every `config` property:
  * `token: ""`: Discord app token. You can find it on Discord developer page
- * `filters`: Filters - more informations [here](https://github.com/PawelekS/Cactu-discord.js/wiki/Filters-creating)
- * `commands`: Commands - more informations [here](https://github.com/PawelekS/Cactu-discord.js/wiki/Commands-creating)
  * `spamConfig: {}`: Settings for spam prevent
    * `interval`: How often spammer have to write messages to get the spam point? (miliseconds)
    * `points`: How many points spammer have to have to get the spammer role?
@@ -41,18 +37,13 @@ So now it`s time to describe every `config` property:
 
 ## Example
 `node --experimental-modules "./app.mjs"`  
-If you haven't `./commands.mjs` and `./filters.mjs` files, go to next wiki pages
 
 ```js
 // app.mjs
 
 import CactuDiscordBot from "cactu-discord.js"
-import commands from "./commands.mjs"
-import filters from "./filters.mjs"
 
 new CactuDiscordBot( {
-  filters,
-  commands,
   spamConfig: {
     roleId: `463646892388122625`,
     interval: 2000,
