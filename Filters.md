@@ -40,3 +40,5 @@ Every filter is evaluated inside bot instance, so you can use only its propertie
 ## All is good but... How can I import filters to bot?
 That's really easy! Type `<prefix>` and bot will return instruction.  
 Send `<prefix> $ load filters` and attach the filters file.
+
+You can use [that file](https://github.com/PawelekS/Cactu-discord.js/blob/master/example-filters.mjs) to load your first filters.
