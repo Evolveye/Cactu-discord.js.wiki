@@ -19,6 +19,8 @@ Let's improve the configuration object.
 Full set of options (still like nothing, lol):
 ```js
 const config = {
+  prefix: String,
+  spaceAfterPrefix: Boolean,
   spamConfig: {
     interval: Number,
     points: Number
