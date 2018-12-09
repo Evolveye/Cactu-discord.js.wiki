@@ -48,6 +48,7 @@ So now it`s time to describe every `config` property:
 import CactuDiscordBot from "cactu-discord.js"
 
 new CactuDiscordBot( {
+  prefix: `cc!`,
   spamConfig: {
     roleId: `463646892388122625`,
     interval: 2000,
@@ -56,3 +57,12 @@ new CactuDiscordBot( {
   token: `This is my own information`
 } )
 ```
+
+## Do you want use pure Discord client?
+No problem! Look at that:
+```js
+const Cactubot = new CactuDiscordBot( {token} )
+
+Cactubot.client.on( `message`, message => console.log( ` Log:`, message.content ) )
+```
+As you can see, `client` property is normal Discord client instance!
