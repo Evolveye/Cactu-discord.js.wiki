@@ -76,6 +76,7 @@ You can translate messages to your native language, or set own crazy message by 
 ```js
 ( {
   myLang: {
+    err_invalidCommand: `❌ That command have invalid code!`,
     err_noCommand: `Command doesn't exists`,
     err_badParam: `Not valid parameter`,
     err_noParam: `You didn't write required parameters`,
