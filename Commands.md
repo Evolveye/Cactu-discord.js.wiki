@@ -101,7 +101,8 @@ Every command is evaluated inside bot class (not instance). Officialy you can us
  * `$.evalCmd( "command")`: Method to evaluating commands
  * `$.sendStatus( "message", "ok|warn|error" )`: Send status to Discord channel
 
-Additionally you can pass your variables by bot constructor:
+Additionally `$.message` has been binded to `m` variable.
+You can pass your variables by bot constructor:
 ```js
 // app.js
 new CactuDiscordBot( {
