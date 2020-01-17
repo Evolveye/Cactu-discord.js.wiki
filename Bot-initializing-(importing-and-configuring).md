@@ -1,19 +1,15 @@
 ## First run
 Firstly, you need to import a bot class.
-Secondly, you have to create a bot instance
-```js
-// app.mjs
+Secondly, you have to create a bot instance.
+Thirdly... nothing. Now your bot should work, just run the file by `node app.js` command
 
-// Firstly:
-import CactuDiscordBot from "cactu-discord.js"
+**Node**: If you have Node.js 12.x or previus, you have to use `--experimental-modules` flag to run the file  
+`node --experimental-modules app.js`
 
-// Secondly:
-new CactuDiscordBot( { token:`/-secret-/` } )
-                          /* ^- configuration object */
-```
-
-That's it! Your bot is working but... it does nothing.  
-Let's improve the configuration object.
+You can look at example files in */example_config* directory (or click on below links)
+ * [Minimal config](https://github.com/Evolveye/Cactu-discord.js/blob/master/example_config/index-minimal.js) - If you just want to run the bot - use that.
+ * [Standard config](https://github.com/Evolveye/Cactu-discord.js/blob/master/example_config/index.js) - If you want to set own prefix, spam detecting, cutom variables - use that.
+ * [Extended CactuBot program](https://github.com/Evolveye/Cactu-discord.js/blob/master/example_config/index-spy_presence.js) - If you want to spy your friends - use that.### 
 
 ## More options than nothing. Configuration object
 Full set of options (still like nothing, lol):
