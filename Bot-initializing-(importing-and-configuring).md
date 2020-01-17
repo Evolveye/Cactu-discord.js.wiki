@@ -3,7 +3,7 @@ Firstly, you need to import a bot class.
 Secondly, you have to create a bot instance.
 Thirdly... nothing. Now your bot should work, just run the file by `node app.js` command
 
-**Node**: If you have Node.js 12.x or previus, you have to use `--experimental-modules` flag to run the file  
+**Note**: If you have Node.js 12.x or previus, you have to use `--experimental-modules` flag to run the file  
 `node --experimental-modules app.js`
 
 You can look at example files in */example_config* directory (or click on below links)
