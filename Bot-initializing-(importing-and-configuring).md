@@ -24,7 +24,7 @@ const config = {
     roleId: String,
   },
   evalVars: {
-    myVariable: 1,
+    /* Anything you want */
   }
 }
 ```
