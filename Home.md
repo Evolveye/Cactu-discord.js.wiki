@@ -5,6 +5,3 @@ Look at the pages under these links:
   * [Bot initializing (importing and configuring)](https://github.com/PawelekS/Cactu-discord.js/wiki/Bot-initializing-(importing-and-configuring))
   * [Commands](https://github.com/PawelekS/Cactu-discord.js/wiki/Commands)
   * [Filters](https://github.com/PawelekS/Cactu-discord.js/wiki/Filters)
-
-With that wiki, you will write a simple Discord bot.  
-Remember. The Cactu projects are using an `import {} export ""` instead of the `require()`, so you have to use `--experimental-modules` node.js flag, and `.mjs` instead of `js` files extensions
